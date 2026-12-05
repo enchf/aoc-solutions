@@ -1,0 +1,11 @@
+#!/bin/sh
+set -eu
+cd "$(dirname "$0")"
+maven=mvn
+if [ -x ./mvnw ]; then
+    maven=./mvnw
+fi
+
+"$maven" -q compile org.apache.maven.plugins:maven-dependency-plugin:3.8.1:build-classpath \
+    -DincludeScope=runtime -Dmdep.outputFile=target/aoc-classpath.txt
+exec "${JAVA_HOME:+$JAVA_HOME/bin/}java" -cp "target/classes:$(cat target/aoc-classpath.txt)" io.github.enchf.aoc.cli.AocCli "$@"

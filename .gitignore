@@ -1,0 +1,7 @@
+target/
+.idea/
+*.iml
+.DS_Store
+
+# Official Advent of Code input for each puzzle day
+/src/main/resources/aoc/*/day-*/input.txt
