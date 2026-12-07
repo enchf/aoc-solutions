@@ -15,6 +15,7 @@ To generate a Kotlin solver for day 1 of the 2026 edition, run the following com
 The language can be `java`, `scala`, `kotlin`, or `groovy`. If you omit `--class`, day 1 gets the class name `Day01`. The command above creates the following files.
 
 - `src/main/kotlin/io/github/enchf/aoc/solutions/FirstPuzzle.kt`
+- `src/main/resources/aoc/2026/day-01/description.md`
 - `src/main/resources/aoc/2026/day-01/input.txt`
 - `src/main/resources/aoc/2026/day-01/samples/01.txt`
 
@@ -27,8 +28,11 @@ Implement `solvePartOne` in the generated class. To fill the first sample from s
 
 Use `./aoc input add 2026 1 --sample` to create the first available sample from 1 through 99. If the destination file already contains data, the command reports an error and preserves its contents. For part two, implement `PartTwoSolver` and its `solvePartTwo` method in the same class.
 
+Write your puzzle notes in `description.md` to display them on their own or before a run. All implementations for the same day share this file.
+
 ```sh
-./aoc run 2026 1 --sample 1
+./aoc show 2026 1
+./aoc run 2026 1 --sample 1 --show-description
 ./aoc run 2026 1
 ./aoc run 2026 1 --part 2
 ```
@@ -37,4 +41,4 @@ The launcher compiles the sources before running the CLI. This project sets `aoc
 
 ## CLI dependency
 
-Maven downloads `io.github.enchf:advent-of-code-cli:0.7.1` from Maven Central. The artifact includes the `new`, `input add`, `list`, and `run` commands and templates for all four languages. Run `./aoc new --help` for the generator’s options.
+Maven downloads `io.github.enchf:advent-of-code-cli:0.8.0` from Maven Central. The artifact includes the `new`, `input add`, `list`, `show`, and `run` commands and templates for all four languages. Run `./aoc new --help` for the generator’s options.
