@@ -1,4 +1,4 @@
-# Day 1: Dusty Shed
+# -- Day 1: Dusty Shed --
 
 "So, you know how we've been having such bad weather?" 
 The Elf's hat is almost blown off her head as she leads you further into the outskirts of the North Pole complex. 
